@@ -1,0 +1,21 @@
+bin,predicted,observed,n,model
+0,0.052522,0.055556,252,Gradient boosting
+1,0.070386,0.083333,252,Gradient boosting
+2,0.084135,0.111111,252,Gradient boosting
+3,0.101185,0.079365,252,Gradient boosting
+4,0.121993,0.146825,252,Gradient boosting
+5,0.145710,0.178571,252,Gradient boosting
+6,0.175759,0.202381,252,Gradient boosting
+7,0.210475,0.277778,252,Gradient boosting
+8,0.288324,0.325397,252,Gradient boosting
+9,0.561135,0.607143,252,Gradient boosting
+0,0.042569,0.039683,252,Logistic regression
+1,0.063222,0.079365,252,Logistic regression
+2,0.081340,0.111111,252,Logistic regression
+3,0.100930,0.091270,252,Logistic regression
+4,0.124508,0.130952,252,Logistic regression
+5,0.152976,0.202381,252,Logistic regression
+6,0.188559,0.186508,252,Logistic regression
+7,0.236772,0.277778,252,Logistic regression
+8,0.311435,0.365079,252,Logistic regression
+9,0.494492,0.583333,252,Logistic regression

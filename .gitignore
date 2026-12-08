@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.streamlit/secrets.toml
+.DS_Store
+audit-output/
+# Local input and export folders are never part of the demo.
+.env
+.env.*
+local-data/
+local-exports/
+.pytest_cache/

@@ -1,0 +1,106 @@
+{
+  "scope": "synthetic educational demo, not production or IFRS 9",
+  "seed": 90426,
+  "currency": "COP",
+  "cutoff_month": "2026-06",
+  "applicant_month": "2026-07",
+  "history": {
+    "all": 18900,
+    "eligible": 16380,
+    "observed_rate": 0.19194139194139195,
+    "recent": 1260
+  },
+  "model": "Logistic regression",
+  "odds_multiplier": 1.6,
+  "base_lgd": 0.55,
+  "adverse_lgd": 0.65,
+  "policy": {
+    "A": {
+      "ceiling": 0.12
+    },
+    "B": {
+      "ceiling": 0.18,
+      "segment": "High debt burden",
+      "segment_ceiling": 0.12
+    }
+  },
+  "windows": [
+    {
+      "Window": "Train",
+      "First cohort": "2019-01",
+      "Last cohort": "2021-09",
+      "Loans": 6930,
+      "Observed default rate": 0.1997114
+    },
+    {
+      "Window": "Calibration",
+      "First cohort": "2022-10",
+      "Last cohort": "2023-06",
+      "Loans": 1890,
+      "Observed default rate": 0.17936508
+    },
+    {
+      "Window": "Test",
+      "First cohort": "2024-07",
+      "Last cohort": "2025-06",
+      "Loans": 2520,
+      "Observed default rate": 0.20674603
+    }
+  ],
+  "metrics": [
+    {
+      "Model": "Logistic regression",
+      "ROC AUC": 0.75046736,
+      "Average precision": 0.47546433,
+      "Brier score": 0.13989525,
+      "Mean predicted PD": 0.1796802,
+      "Observed default rate": 0.20674603
+    },
+    {
+      "Model": "Gradient boosting",
+      "ROC AUC": 0.74319885,
+      "Average precision": 0.47343671,
+      "Brier score": 0.1396975,
+      "Mean predicted PD": 0.1811626,
+      "Observed default rate": 0.20674603
+    }
+  ],
+  "comparison": [
+    {
+      "policy": "A",
+      "applications": 2200,
+      "approvals": 973,
+      "approval_rate": 0.442273,
+      "approved_ead_cop": 8809030000.0,
+      "base_loss_cop": 371405419.815276,
+      "stress_loss_cop": 668592525.06942,
+      "stress_loss_rate": 0.075899
+    },
+    {
+      "policy": "B",
+      "applications": 2200,
+      "approvals": 1381,
+      "approval_rate": 0.627727,
+      "approved_ead_cop": 13223570000.0,
+      "base_loss_cop": 728056142.718987,
+      "stress_loss_cop": 1287693001.641621,
+      "stress_loss_rate": 0.097379
+    }
+  ],
+  "base_pd_sensitivity_odds_grid": [
+    1.0,
+    1.1,
+    1.25,
+    1.5,
+    2.0
+  ],
+  "loss_bridge_cop": {
+    "exposure_effect_cop": 335057145.41,
+    "loss_rate_effect_cop": 284043331.16,
+    "b_reference_exposure_cop": 429881814.33,
+    "b_reference_loss_rate_cop": 189218662.25,
+    "symmetric_exposure_cop": 382469479.87,
+    "symmetric_loss_rate_cop": 236630996.7,
+    "net_cop": 619100476.57
+  }
+}

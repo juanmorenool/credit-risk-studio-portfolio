@@ -1,0 +1,31 @@
+[theme]
+base = "dark"
+primaryColor = "#c6ec97"
+backgroundColor = "#161c19"
+secondaryBackgroundColor = "#202a25"
+textColor = "#eff6ed"
+font = "IBM Plex Sans"
+headingFont = "Manrope"
+baseRadius = "0.5rem"
+borderColor = "#485951"
+showWidgetBorder = true
+
+[[theme.fontFaces]]
+family = "IBM Plex Sans"
+url = "app/static/fonts/ibm.ttf"
+weight = "100 700"
+style = "normal"
+
+[[theme.fontFaces]]
+family = "Manrope"
+url = "app/static/fonts/manrope.ttf"
+weight = "200 800"
+style = "normal"
+
+[server]
+headless = true
+enableStaticServing = true
+[browser]
+gatherUsageStats = false
+[client]
+toolbarMode = "viewer"

@@ -1,0 +1,38 @@
+name: Reproducibility checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        runner: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: "pip"
+          cache-dependency-path: requirements-lock.txt
+      - name: Install locked dependencies
+        run: python -m pip install -r requirements-lock.txt
+      - name: Verify installed dependencies
+        run: python -m pip check
+      - name: Run data, risk and Streamlit tests
+        run: python -m unittest discover -s tests -p "test_*.py" -v
+      - name: Rebuild the reproducibility evidence
+        run: python -m creditstudio.audit --output audit-output
+      - name: Compare regenerated evidence with the reviewed demo
+        run: python scripts/check_evidence.py

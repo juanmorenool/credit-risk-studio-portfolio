@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "products": {
+    "personal": {
+      "title": "Personal loans",
+      "predictors": ["monthly_income_cop", "term_months", "principal_cop", "debt_service_ratio", "prior_30dpd", "credit_history_months", "income_volatility"],
+      "exposure_columns": ["principal_cop"], "ead_rule": "principal", "lgd": 0.55
+    },
+    "card": {
+      "title": "Credit cards",
+      "predictors": ["monthly_income_cop", "debt_service_ratio", "prior_30dpd", "credit_history_months", "drawn_cop", "limit_cop"],
+      "exposure_columns": ["drawn_cop", "limit_cop"], "ead_rule": "revolver", "lgd": 0.68, "ccf": 0.50
+    },
+    "sme": {
+      "title": "SME term loans",
+      "predictors": ["monthly_revenue_cop", "debt_service_coverage", "business_age_months", "principal_cop", "term_months", "debt_service_ratio", "prior_30dpd"],
+      "exposure_columns": ["principal_cop"], "ead_rule": "principal", "lgd": 0.48
+    }
+  }
+}

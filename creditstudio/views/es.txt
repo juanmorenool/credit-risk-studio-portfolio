@@ -1,0 +1,225 @@
+**A · Blanket policy**|**A · Política general**
+**B · Targeted policy**|**B · Política segmentada**
+**Default choice: logistic regression.** The tree model is a challenger, not an automatic upgrade. Synthetic metrics illustrate validation, not expected real-world performance.|**Modelo de referencia: regresión logística.** El modelo de árboles sirve como comparación. Las métricas sintéticas ilustran la validación, no el desempeño en datos reales.
+**Expected loss = Σ (PD × LGD × EAD)** across accepted applicants. Stress multiplies PD **odds**, not PD itself. Term-loan EAD uses origination principal as a conservative proxy; cards add a share of the undrawn line. This is not accounting ECL.|**Pérdida esperada = Σ (PD × LGD × EAD)** para las solicitudes aprobadas. El estrés multiplica los **odds** de la PD, no la probabilidad directamente. En préstamos, la exposición se aproxima con el principal inicial; en tarjetas se suma una fracción del cupo disponible. No es una provisión contable.
+01 / Historical monitoring|01 / Seguimiento de cartera
+02 / Prospective simulation|02 / Simulación prospectiva
+03 / Decision comparison|03 / Comparación de decisiones
+04 / Model evidence|04 / Evidencia del modelo
+A positive intercept signals underprediction in aggregate. A slope of one is ideal; a slope below one suggests overly spread predictions. Held-out diagnostics are never applied to the fitted models.|Un intercepto positivo indica subestimación en promedio. La pendiente ideal es uno; una menor sugiere predicciones demasiado dispersas. Estos diagnósticos de prueba no se usan para ajustar los modelos.
+A: maximum base PD (%)|A: PD base máxima (%)
+A: {v0}|A: {v0}
+Applications approved|Solicitudes aprobadas
+Applied cap for this segment: {v0}%. All others use {v1}%.|Tope aplicado a este segmento: {v0}%. Los demás usan {v1}%.
+Apply a policy to {v0} separate applicants. Stress their expected loss without changing who the policy accepts.|Aplica una política a {v0} solicitantes de una muestra separada. Estima la pérdida bajo estrés sin cambiar a quién aprueba.
+Apply an assumed uplift to base PD odds, re-run both approval rules, then apply the separate adverse scenario.|Aumenta hipotéticamente los odds de la PD base, vuelve a aplicar ambas reglas y luego evalúa el escenario adverso por separado.
+Approved EAD (COP)|Exposición aprobada (COP)
+Assumed base PD odds uplift|Multiplicador supuesto de odds de la PD base
+Assumed multiplier on base PD odds|Multiplicador supuesto de odds de la PD base
+At six months on book, the {v0} cohort reached {v1} versus {v2} for {v3}. The comparison uses the same loan age.|A los seis meses, la cohorte {v0} llegó a {v1}, frente a {v2} en {v3}. La comparación usa la misma antigüedad.
+B vs A: {v0} approvals and {v1} stress loss. At A’s loss rate, the exposure change accounts for {v2}. The remaining {v3} is the change in expected loss per peso of exposure.|B frente a A: {v0} aprobaciones y {v1} de pérdida adversa. A la tasa de pérdida de A, el cambio en exposición explica {v2}. Los {v3} restantes corresponden al cambio de pérdida por peso expuesto.
+B-only approvals|Aprobaciones solo en B
+B-only average base PD|PD base media del grupo solo B
+B-only exposure|Exposición del grupo solo B
+B-only loss-only hurdle|Pérdida adversa / exposición (solo B)
+B: general maximum base PD (%)|B: PD base máxima general (%)
+B: segment maximum base PD (%)|B: PD base máxima del segmento (%)
+B: segment to tighten|B: segmento con límite más estricto
+Base EL (COP)|Pérdida esperada base (COP)
+Base LGD {v0}. Under stress: {v1}. Approval uses base PD; stress isolates a change in credit risk, not a new decision rule.|LGD base: {v0}. Bajo estrés: {v1}. La aprobación usa la PD base. El estrés mide el cambio en riesgo sin modificar la regla de decisión.
+Blank cells indicate unobserved months, not zero delinquency. Each cell uses the original cohort count as denominator.|Las celdas vacías son meses no observados, no mora cero. El denominador de cada celda es el número original de créditos de la cohorte.
+Calibration is a decision risk|La calibración afecta la decisión
+Cohort|Cohorte
+Compare a blanket limit with a targeted limit on the same applicants and under the same stress.|Compara un tope general y uno segmentado, con los mismos solicitantes y el mismo escenario adverso.
+Compared with the same policy without the segment cap: {v0} fewer approvals and {v1} less stress loss. Applied cap: {v2}%.|Frente a la misma política sin tope por segmento: {v0} aprobaciones menos y {v1} menos de pérdida adversa. Tope aplicado: {v2}%.
+COP millions|Millones de COP
+Defaults|Incumplimientos
+Download calibration diagnostics|Descargar diagnóstico de calibración
+Download cohort metrics|Descargar métricas por cohorte
+Download comparison by segment|Descargar comparación por segmento
+Download incremental by segment|Descargar aprobaciones incrementales por segmento
+Download incremental summary|Descargar resumen incremental
+Download PD sensitivity|Descargar sensibilidad de PD
+Download policy comparison|Descargar comparación de políticas
+Download policy results|Descargar resultados de política
+Download validation metrics|Descargar métricas de validación
+Ever 90+ DPD|Mora acumulada de 90+ días
+Every row reconciles to the same total (B minus A). The symmetric bridge averages the two orderings and is still descriptive, not causal.|Cada fila llega al mismo total (B menos A). El cálculo simétrico promedia ambos órdenes y es descriptivo, no causal.
+Expected loss (COP millions)|Pérdida esperada (millones de COP)
+Free slope|Pendiente estimada
+IF PD IS TOO LOW|SI LA PD ESTÁ SUBESTIMADA
+Illustrative grid, not estimated from held-out outcomes or generated recent cohorts. Re-selection and fixed-book revaluation answer different questions. No held-out labels are used to change the original test results.|Escenarios ilustrativos, no estimados con los datos de prueba ni con cohortes recientes. Volver a seleccionar y revalorar las aprobaciones originales responden preguntas distintas. Los resultados originales de prueba no se modifican.
+Incremental approvals|Aprobaciones incrementales
+Intercept (slope fixed at 1)|Intercepto (pendiente fija en 1)
+Loans|Créditos
+Loss bridge: A, B and symmetric references|Descomposición de pérdida: referencias A, B y simétrica
+Lower total loss does not imply a better policy. Pricing, economics and model uncertainty are outside this comparison.|Una pérdida total menor no implica una mejor política. La comparación no incluye precios, rentabilidad ni incertidumbre del modelo.
+Maximum base PD (%)|PD base máxima (%)
+Mean predicted PD|PD media estimada
+MOB|Mes de antigüedad
+Months on book|Meses desde el desembolso
+No observed cohorts in this window.|No hay cohortes observadas en este período.
+Observed default rose from {v0} in calibration to {v1} on test. The logistic mean PD on test was {v2}. This gap is diagnostic; it does not justify adding the same percentage points to every applicant.|El incumplimiento observado subió de {v0} en calibración a {v1} en prueba. La PD media de la logística en prueba fue {v2}. Esta brecha no justifica sumar los mismos puntos porcentuales a todos los solicitantes.
+Observed rate|Tasa observada
+One ceiling across all applicants.|Un solo tope para todos los solicitantes.
+Only B approves the B-only group; only A approves the A-only group. Both are reported if the policies cross.|Cada grupo reúne a quienes aprueba solo una política. Si las políticas no son anidadas, se muestran los dos grupos.
+Optional segment cap|Tope opcional por segmento
+Origination month|Mes de originación
+Out-of-time results|Resultados en cohortes posteriores
+PD sensitivity, not refitting|Sensibilidad de PD sin reentrenar
+Points split each test sample into ten equally sized score groups. Calibration is fitted before the test window. Lower Brier is better.|Cada punto corresponde a uno de diez grupos del mismo tamaño en prueba, ordenados por puntaje. La calibración se ajusta antes de la ventana de prueba. Un Brier menor es mejor.
+Policy {v0} approvals at {v1}×|Aprobaciones de política {v0} con {v1}×
+Probability model|Modelo de probabilidad
+Re-selected book: {v0} under stress. Original approvals revalued: {v1}.|Pérdida adversa si reaplicas el filtro: {v0}. Si conservas las aprobaciones originales y revaloras: {v1}.
+Read cumulative 90+ days past due (DPD) by origination cohort and months on book (MOB).|Consulta la mora acumulada de 90 días o más por cohorte y antigüedad del crédito.
+Recent = last six observed origination months. The 12-month rate excludes immature loans.|Recientes: los últimos seis meses de originación observados. La tasa a 12 meses excluye créditos con seguimiento incompleto.
+Segment breakdown and formula|Detalle por segmento y fórmula
+Segment maximum PD (%)|PD máxima del segmento (%)
+Shared LGD uplift (pp)|Aumento de LGD para ambas políticas (pp)
+Shared probability model|Modelo para ambas políticas
+Shared stress on default odds|Estrés de odds para ambas políticas
+Stress adds {v0} in expected loss. {v1} contributes {v2} of that increase.|El estrés agrega {v0} de pérdida esperada. {v1} aporta {v2} del aumento.
+Stress EL (COP)|Pérdida adversa (COP)
+Stress expected loss (COP millions)|Pérdida adversa esperada (millones de COP)
+Stress LGD uplift (pp)|Aumento de LGD bajo estrés (pp)
+Stress on default odds|Estrés aplicado a los odds de incumplimiento
+Switching groups and segments|Detalle de cambios por grupo y segmento
+The loss-rate bridge is undefined if either policy approves no exposure. Counts and total losses are still shown.|La descomposición no se define si alguna política no aprueba exposición. Se siguen mostrando los conteos y las pérdidas totales.
+This can only tighten the policy. The applied cap cannot exceed the general maximum.|Este tope solo puede endurecer la política. No puede superar el máximo general.
+Trailing origination window (months)|Ventana de originación (meses)
+Train, calibrate and test in sequential windows, with a 12-month gap for outcomes to mature.|Entrena, calibra y prueba en ventanas sucesivas, dejando doce meses de separación para observar los resultados.
+What would we approve?|¿Qué solicitudes aprobaríamos?
+Where did delinquency build?|¿Dónde se acumuló la mora?
+Which model earns its place?|¿Qué modelo justifica su uso?
+Which policy trades off less?|¿Qué cambia entre las dos políticas?
+WHO CHANGES DECISION|QUIÉNES CAMBIAN DE DECISIÓN
+{v0} applicants are also A-only. Net policy changes are the two groups’ differences, not the B-only total.|Hay {v0} solicitantes que solo aprueba A. El cambio neto es la diferencia entre los dos grupos, no el total de B.
+{v0} approvals out of {v1} applications · Average base PD on approved book: {v2}|{v0} aprobaciones de {v1} solicitudes · PD base media de los aprobados: {v2}
+{v0} of the B-only exposure would cover {v1} of modeled adverse loss alone. It excludes funding, operating costs and timing; it is not a profitability claim.|El {v0} de la exposición exclusiva de B cubriría {v1} de pérdida adversa estimada. No incluye fondeo, costos operativos ni momento de los flujos; no mide rentabilidad.
+CREDIT RISK STUDIO  /  RESEARCH DEMO|CREDIT RISK STUDIO  /  DEMOSTRACIÓN
+Data source|Fuente de datos
+Synthetic demo|Demo sintética
+Load product data|Cargar datos del producto
+Product|Producto
+Last observable month|Último mes observado
+Treat the selected month as fully observed. Use only non-sensitive demo data.|El mes seleccionado debe estar completamente observado. Usa solo datos de prueba no sensibles.
+Historical originations CSV|CSV de originaciones históricas
+New applications CSV|CSV de nuevas solicitudes
+History template|Plantilla de historial
+Applications template|Plantilla de solicitudes
+Educational portfolio project. No customer data. Not credit, accounting or regulatory advice.|Proyecto educativo. Sin datos de clientes. No es asesoría crediticia, contable ni regulatoria.
+Portfolio project|Proyecto de portafolio
+Diagnose delinquency. Test a lending policy. Explain the trade-off.|Analiza la mora, prueba una política de crédito y explica sus efectos.
+Upload both CSVs to run the same workflow for your product. The data templates are in the sidebar.|Carga ambos CSV para ejecutar el mismo flujo para el producto. Las plantillas están en la barra lateral.
+Inputs not ready|No se pudieron validar los datos
+Technical details|Detalle técnico
+Observation cutoff: {date}  ·  Currency: COP  ·  Default definition: first 90+ DPD within 12 months|Corte de observación: {date} · Moneda: COP · Incumplimiento: primera mora de 90 días o más dentro de 12 meses
+View|Vista
+Portfolio|Cartera
+Approval lab|Simulador de aprobación
+Policy comparison|Comparación de políticas
+Model validation|Validación de modelos
+Personal loans|Préstamos de consumo
+Credit cards|Tarjetas de crédito
+SME term loans|Créditos a pymes
+No segment cap|Sin tope por segmento
+High debt burden|Carga de deuda alta
+Prior delinquency|Mora previa
+Lower-risk profile|Perfil de menor riesgo
+Unclassified|Sin clasificar
+Logistic regression|Regresión logística
+Gradient boosting|Gradient boosting
+Historical loans|Créditos históricos
+12-month mature|12 meses observados
+Observed 12m default|Incumplimiento observado a 12 meses
+Recent originations|Originaciones recientes
+Approval rate|Tasa de aprobación
+Approved EAD|Exposición aprobada
+Base expected loss|Pérdida esperada base
+Stress expected loss|Pérdida esperada adversa
+Approved exposure|Exposición aprobada
+Stress loss / exposure|Pérdida adversa / exposición
+Policy|Política
+Applications|Solicitudes
+Approvals|Aprobaciones
+Stress EL / EAD|Pérdida adversa / exposición
+Base|Base
+Stress|Adverso
+Segment|Segmento
+Scenario|Escenario
+Model|Modelo
+Calibration actual|Observado en calibración
+Test actual|Observado en prueba
+Test mean PD|PD media en prueba
+Test actual − PD|Observado menos PD en prueba
+Window|Ventana
+Train|Entrenamiento
+Calibration|Calibración
+Test|Prueba
+First cohort|Primera cohorte
+Last cohort|Última cohorte
+Observed default rate|Incumplimiento observado
+ROC AUC|AUC ROC
+Average precision|Precisión promedio
+Brier score|Puntaje de Brier
+Observations|Observaciones
+Reference|Referencia
+A reference|Referencia A
+B reference|Referencia B
+Symmetric average|Promedio simétrico
+Exposure (COP)|Efecto exposición (COP)
+Loss rate (COP)|Efecto tasa de pérdida (COP)
+Net change (COP)|Cambio neto (COP)
+B only|Solo B
+A only|Solo A
+Unchanged|Sin cambio
+Change|Cambio
+Exposure|Exposición
+Base EL|Pérdida base
+Stress EL|Pérdida adversa
+Adverse loss per peso|Pérdida adversa por peso
+Average base PD|PD base promedio
+{delta} vs 1.00×|{delta} frente a 1,00×
+Stress increment (COP)|Aumento de pérdida adversa (COP)
+Approved count|Créditos aprobados
+COP {amount}bn|COP {amount} mil M
+COP {amount}m|COP {amount} M
+CREDIT LAB|LABORATORIO DE CRÉDITO
+Data|Datos
+Data settings|Configuración de datos
+Uploaded data mode|Modo de carga CSV
+Two CSVs required · {n} of 2 attached|Se requieren dos CSV · {n} de 2 adjuntos
+Upload both CSVs to run the same workflow for your product. The data templates are under Data.|Carga ambos CSV para ejecutar el análisis de tu producto. Las plantillas están en Datos.
+Portfolio / 12 months|Cartera / 12 meses
+Observation cutoff|Corte de observación
+The 12-month rate excludes immature loans.|La tasa excluye los créditos sin 12 meses de observación.
+Cumulative delinquency by cohort|Mora acumulada por cohorte
+Single-policy result|Resultado de una política
+Approved / evaluated|Aprobadas / evaluadas
+Stress changes expected loss, not who is approved.|El estrés cambia la pérdida esperada, no quién aprueba.
+Calibration on test|Calibración en prueba
+Observed rate minus logistic PD|Tasa observada menos PD de la logística
+This gap is a diagnostic, not an adjustment to individual PDs.|La brecha es un diagnóstico, no un ajuste a las PD individuales.
+Calibration by decile|Calibración por decil
+Policy controls|Parámetros de las políticas
+Policy B vs A / summary|Política B frente a A / resumen
+Net change in approvals|Cambio neto en aprobaciones
+Net exposure change|Cambio neto de exposición
+Net stress loss change|Cambio neto en pérdida bajo estrés
+The hurdle covers modeled loss only for B-only approvals; it does not measure profitability.|El umbral cubre solo la pérdida modelada para las aprobaciones exclusivas de B; no mide rentabilidad.
+Blanket limit|Tope uniforme
+Targeted limit|Tope segmentado
+Same {n} applicants|Las mismas {n} solicitudes
+Symmetric loss bridge|Descomposición simétrica
+Exposure effect|Efecto de exposición
+Loss-rate effect|Efecto de tasa de pérdida
+Portfolio figures and definitions|Cifras y definiciones de cartera
+Model evidence tables|Tablas de validación del modelo
+Scenario controls|Controles del escenario
+Decision rule|Regla de aprobación
+Adverse scenario|Escenario adverso
+Loss by segment|Pérdida por segmento
+Approvals that change|Aprobaciones que cambian
+PD sensitivity|Sensibilidad de PD
+Policy detail and exports|Tablas y descargas de políticas
+Net exposure change: {v0}|Cambio neto de exposición: {v0}
