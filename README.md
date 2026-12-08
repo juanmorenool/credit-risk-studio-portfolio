@@ -64,8 +64,5 @@ If base default odds are hypothetically **1.25×** higher, policy B accepts **1,
 
 Design references: [CredLens](https://github.com/FilipePessoa30/CredLens) for separating evidence and interface; [Lending Club credit-risk demo](https://github.com/tubolyroli/lending-club-credit-risk) for communicating decisions. No code, assets or reported results were copied.
 
-## Development and review
+ 
 
-This is an AI-assisted portfolio implementation with iterative human review of the scope, scenarios and interface. This repository starts from the complete v2.4.1 snapshot. The development history is preserved separately. The project is for demonstration, not deployment or real lending decisions.
-
-See [reproduction checks](docs/reproduce.md) and the [release verification guide](docs/release-checks.md).
